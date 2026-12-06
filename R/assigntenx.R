@@ -28,8 +28,8 @@ assigntenx <- function(list.pairs = list.pairs,
     classes <- classes[!grepl("None", classes)]
   } else{
     classes.list    <- switch(method,
-                              unique_paired = chain_classes$unique_paired,
-                              sticky_ends = chain_classes$sticky_ends)
+                              unique_paired = clonality::chain_classes$unique_paired,
+                              sticky_ends = clonality::chain_classes$sticky_ends)
 
     classes         <- switch(cell, "B"   = classes.list$BigCell.classes,
                               "T"   = classes.list$TabCell.classes,

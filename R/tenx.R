@@ -192,7 +192,7 @@ tenx <- function(data = NULL,
     # Single sample (existing behavior)
     if (is.null(data)) {
       warning("No input. Running on example data.")
-      data <- Cellranger7_BCR1
+      data <- clonality::Cellranger7_BCR1
     }
 
     data <- .tenx_prepare_sample(

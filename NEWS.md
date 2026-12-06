@@ -1,3 +1,10 @@
+# clonality (development version)
+
+Bug fix: `clonality::tenx()` failed with "object 'chain_classes' not found" unless the
+package had been attached with `library(clonality)`. `assigntenx()` and the example-data
+fallback in `tenx()` now refer to the package datasets as `clonality::chain_classes` and
+`clonality::Cellranger7_BCR1`, so both work when called with `clonality::`.
+
 # clonality 0.15
 
 README updated to document multi-sample ingestion (v0.13) and per-chain
